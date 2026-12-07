@@ -4,7 +4,7 @@
 // before it is run (static_test.go).
 package libproof
 
-import "go.viff.dev/viff/internal/lp"
+import "github.com/go-air/lp"
 
 // Key names a lease.
 type Key string

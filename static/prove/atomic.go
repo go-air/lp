@@ -36,9 +36,9 @@ import (
 	"github.com/go-air/gini/z"
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp"
-	"go.viff.dev/viff/internal/lp/static/sym"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp"
+	"github.com/go-air/lp/static/sym"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // AtomicRead is one read a taking ends on.
@@ -107,7 +107,7 @@ func (sys *System[S]) Atomic(voc *vocab.Vocabulary) ([]Taking, []Guard, AtomicSt
 				if _, isGo := in.(*ssa.Go); !isGo {
 					called[callee] = true
 				}
-				if AtomicLines && callee.Pkg != nil && callee.Pkg.Pkg.Path() == "go.viff.dev/viff/internal/lp" && callee.Name() == "Go" {
+				if AtomicLines && callee.Pkg != nil && callee.Pkg.Pkg.Path() == "github.com/go-air/lp" && callee.Name() == "Go" {
 					for _, a := range c.Common().Args {
 						var g *ssa.Function
 						switch x := a.(type) {

@@ -13,10 +13,10 @@ import (
 	"github.com/go-air/gini/z"
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp"
-	"go.viff.dev/viff/internal/lp/static/pkglp"
-	"go.viff.dev/viff/internal/lp/static/sym"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp"
+	"github.com/go-air/lp/static/pkglp"
+	"github.com/go-air/lp/static/sym"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // Kind is a way the code and its step disagree.

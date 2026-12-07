@@ -5,10 +5,10 @@ import (
 	"strings"
 	"testing"
 
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/prove"
-	tilllp "go.viff.dev/viff/internal/lp/static/prove/internal/owedfix/libproof"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/prove"
+	tilllp "github.com/go-air/lp/static/prove/internal/owedfix/libproof"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // TestOwedSummaries reads internal/owedfix, where what each caller owes is

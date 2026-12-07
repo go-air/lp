@@ -13,7 +13,7 @@ import (
 	"github.com/go-air/reach/bmc"
 	"github.com/go-air/reach/iic"
 
-	"go.viff.dev/viff/internal/lp"
+	"github.com/go-air/lp"
 )
 
 // Verdict is what was found of one claim.

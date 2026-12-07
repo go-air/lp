@@ -14,9 +14,9 @@
 package lease
 
 import (
-	"go.viff.dev/viff/internal/lp"
+	"github.com/go-air/lp"
 
-	lplease "go.viff.dev/viff/internal/lp/static/testdata/lease/libproof"
+	lplease "github.com/go-air/lp/static/testdata/lease/libproof"
 )
 
 // Store is a store of a kind: it tells lp of each write, once, here.

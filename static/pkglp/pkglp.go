@@ -1,5 +1,5 @@
 // Package pkglp is the one place in the static reader that knows what
-// internal/lp looks like: what its functions and methods are called, and
+// go-air/lp looks like: what its functions and methods are called, and
 // what each is for. Every other package asks here, by go/types object, and gets a
 // Role back; none of them holds a name of lp's.
 //
@@ -19,7 +19,7 @@ import (
 
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp"
+	"github.com/go-air/lp"
 )
 
 // Path is lp's import path.

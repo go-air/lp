@@ -6,12 +6,12 @@ package summary
 import (
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp/static/addr"
-	"go.viff.dev/viff/internal/lp/static/calls"
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/region"
-	"go.viff.dev/viff/internal/lp/static/site"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp/static/addr"
+	"github.com/go-air/lp/static/calls"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/region"
+	"github.com/go-air/lp/static/site"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // Change is one thing a step's code may do to a fact.

@@ -10,9 +10,9 @@ import (
 	"github.com/go-air/gini/z"
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp"
-	"go.viff.dev/viff/internal/lp/static/sym"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp"
+	"github.com/go-air/lp/static/sym"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // Exclusion is a step that cannot be taken while another is between its

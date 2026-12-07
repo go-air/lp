@@ -5,11 +5,11 @@ import (
 	"strings"
 	"testing"
 
-	"go.viff.dev/viff/internal/lp/static"
-	"go.viff.dev/viff/internal/lp/static/addr"
-	"go.viff.dev/viff/internal/lp/static/finding"
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/rule"
+	"github.com/go-air/lp/static"
+	"github.com/go-air/lp/static/addr"
+	"github.com/go-air/lp/static/finding"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/rule"
 )
 
 // TestLease reads testdata/lease, where what should be found is known in

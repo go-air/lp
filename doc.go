@@ -6,7 +6,7 @@
 // true of it is a list of statements. [Explore] visits every state the steps
 // can reach and says, of each statement, whether it holds, with a shortest
 // way to break it where it does not. That is the first use, and needs nothing
-// else: the designs in internal/trigger/design are models and their tests.
+// else: a design is a model and its test.
 //
 // The rest of the package does three more things with a model:
 //
@@ -19,8 +19,7 @@
 //     model says may come from outside, in every order the model allows, and
 //     checks what the code then does.
 //
-// A fourth lives beside the package, in a module of its own: the prover,
-// internal/lp/static. It shows with go-air/reach what the rest checks by
+// A fourth lives beside the package: the prover, lp/static. It shows with go-air/reach what the rest checks by
 // search and by running, including that the code of a step is atomic.
 //
 // Each section below uses only terms the sections before it define. Where
@@ -443,14 +442,13 @@
 // uses this. Without it, the Driver waits for Quiet to pass with no events,
 // which is a guess.
 //
-// # The prover: internal/lp/static
+// # The prover: lp/static
 //
 // Everything above checks by search, or by running the code. The prover,
-// internal/lp/static, proves instead. It makes the model a circuit and asks
-// go-air/reach, a symbolic model checker. It is a Go module of its own,
-// since it needs golang.org/x/tools and go-air/reach, so viff's own build
-// and tests leave it out: run its tests from its directory. Its design is
-// in DESIGN.md and STATIC.md there.
+// lp/static, proves instead. It makes the model a circuit and asks
+// go-air/reach, a symbolic model checker. It needs golang.org/x/tools and
+// go-air/reach; package lp itself imports only the standard library. Its
+// design is in DESIGN.md and STATIC.md there.
 //
 // It shows three links, from the statements down to the code:
 //

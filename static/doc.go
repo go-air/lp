@@ -1,4 +1,4 @@
-// Package static reads a Go program that is instrumented with internal/lp,
+// Package static reads a Go program that is instrumented with go-air/lp,
 // and the models it is instrumented against, and says what the code of each
 // step may do. It does not run the program. STATIC.md is its design.
 //

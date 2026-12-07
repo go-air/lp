@@ -8,10 +8,10 @@ import (
 
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/pkglp"
-	"go.viff.dev/viff/internal/lp/static/rule"
-	"go.viff.dev/viff/internal/lp/static/site"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/pkglp"
+	"github.com/go-air/lp/static/rule"
+	"github.com/go-air/lp/static/site"
 )
 
 // Region is the code of one taking of a step.

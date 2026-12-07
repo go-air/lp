@@ -27,7 +27,7 @@ var (
 	binders []func(Written)
 	// Skip is the import path prefixes of code that only carries a change: a
 	// change is reported as made by the nearest function outside them.
-	Skip = []string{"go.viff.dev/viff/internal/lp."}
+	Skip = []string{"github.com/go-air/lp."}
 )
 
 // BeginTest says which test the events that follow belong to.
@@ -184,7 +184,7 @@ func caller() string {
 	// A write to the store is made by whoever asked the store for it, not by
 	// the reading of it into facts.
 	for i, f := range fs {
-		if f.Function == "go.viff.dev/viff/internal/lp.Wrote" {
+		if f.Function == "github.com/go-air/lp.Wrote" {
 			fs = fs[i+1:]
 			break
 		}

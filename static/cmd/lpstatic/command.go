@@ -5,9 +5,9 @@ import (
 
 	"github.com/scott-cotton/cli"
 
-	"go.viff.dev/viff/internal/lp/static"
-	"go.viff.dev/viff/internal/lp/static/addr"
-	"go.viff.dev/viff/internal/lp/static/report"
+	"github.com/go-air/lp/static"
+	"github.com/go-air/lp/static/addr"
+	"github.com/go-air/lp/static/report"
 )
 
 // Config is the options of lpstatic.
@@ -27,7 +27,7 @@ func Command() *cli.Command {
 	}
 	return cli.NewCommandAt(&cfg.Command, "lpstatic").
 		WithSynopsis("lpstatic [opts] packages...").
-		WithDescription("lpstatic reads a module instrumented with internal/lp and reports, for each step of its models, what the code that takes the step may change, beside what the model says and what a recording saw.").
+		WithDescription("lpstatic reads a module instrumented with go-air/lp and reports, for each step of its models, what the code that takes the step may change, beside what the model says and what a recording saw.").
 		WithOpts(opts...).
 		WithRun(cfg.run)
 }

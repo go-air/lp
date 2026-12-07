@@ -1,7 +1,7 @@
-module go.viff.dev/viff/internal/lp/static/testdata/lease
+module github.com/go-air/lp/static/testdata/lease
 
 go 1.27.1
 
-require go.viff.dev/viff v0.0.0
+require github.com/go-air/lp v0.0.0
 
-replace go.viff.dev/viff => ../../../../..
+replace github.com/go-air/lp => ../../..

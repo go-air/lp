@@ -8,8 +8,8 @@ import (
 
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // Changes is the fields of the model's state that a step's method assigns,

@@ -1,9 +1,9 @@
 # Reading the code: `lp/static`
 
-> Brought into viff from proofex (branch `work/history`, its working tree as
-> of 2026-12-04). Paths such as `demo/`, `viff/*.txt`, `GOALS.md`,
-> `JOURNAL.md` and `SHOWCASE.md` are in that repository, not here. In viff,
-> `lp` is `internal/lp` and this module is `internal/lp/static`.
+> Written in proofex (branch `work/history`, its working tree as of
+> 2026-12-04), and kept for a time in viff as `internal/lp/static`. Paths such
+> as `demo/`, `viff/*.txt`, `GOALS.md`, `JOURNAL.md` and `SHOWCASE.md` are in
+> proofex, not here. Here `lp` is the module's root and this is `lp/static`.
 
 The part of proofex that checks a package against its model without running
 it. `DESIGN.md` has the whole shape: three links from statements down to

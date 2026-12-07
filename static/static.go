@@ -1,15 +1,15 @@
 package static
 
 import (
-	"go.viff.dev/viff/internal/lp/static/addr"
-	"go.viff.dev/viff/internal/lp/static/calls"
-	"go.viff.dev/viff/internal/lp/static/finding"
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/region"
-	"go.viff.dev/viff/internal/lp/static/rule"
-	"go.viff.dev/viff/internal/lp/static/site"
-	"go.viff.dev/viff/internal/lp/static/summary"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp/static/addr"
+	"github.com/go-air/lp/static/calls"
+	"github.com/go-air/lp/static/finding"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/region"
+	"github.com/go-air/lp/static/rule"
+	"github.com/go-air/lp/static/site"
+	"github.com/go-air/lp/static/summary"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // Options says what to read and how.

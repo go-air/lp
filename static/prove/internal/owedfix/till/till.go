@@ -7,7 +7,7 @@ package till
 import (
 	"sync"
 
-	tilllp "go.viff.dev/viff/internal/lp/static/prove/internal/owedfix/libproof"
+	tilllp "github.com/go-air/lp/static/prove/internal/owedfix/libproof"
 )
 
 // Till is one drawer.

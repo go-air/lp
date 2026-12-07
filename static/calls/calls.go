@@ -8,7 +8,7 @@ import (
 	"golang.org/x/tools/go/callgraph/vta"
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp/static/load"
+	"github.com/go-air/lp/static/load"
 )
 
 // Call is one call: where it is made.

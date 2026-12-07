@@ -8,10 +8,10 @@ import (
 	"github.com/go-air/gini/z"
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp"
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/pkglp"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/pkglp"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // follow is Eval.Follow for a coarse reading: into what can come to a

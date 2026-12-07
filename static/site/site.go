@@ -10,10 +10,10 @@ import (
 
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/pkglp"
-	"go.viff.dev/viff/internal/lp/static/rule"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/pkglp"
+	"github.com/go-air/lp/static/rule"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // Kind is what a call into lp does.

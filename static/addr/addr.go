@@ -19,10 +19,10 @@ import (
 
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp/static/calls"
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/pkglp"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp/static/calls"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/pkglp"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // Options bounds how far a value is followed back.

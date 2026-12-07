@@ -11,9 +11,9 @@ import (
 	"github.com/go-air/reach"
 	"github.com/go-air/reach/iic"
 
-	"go.viff.dev/viff/internal/lp"
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/sym"
+	"github.com/go-air/lp"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/sym"
 )
 
 // ManyVerdict is what was found of one statement, of every one of many.

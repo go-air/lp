@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"go.viff.dev/viff/internal/lp"
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // TB is the part of testing.TB this needs.

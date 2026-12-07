@@ -6,7 +6,7 @@ import (
 
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp/static/sym/symtest"
+	"github.com/go-air/lp/static/sym/symtest"
 )
 
 func TestDump(t *testing.T) {

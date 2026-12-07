@@ -15,10 +15,10 @@ import (
 	"golang.org/x/tools/go/packages"
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp"
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/pkglp"
-	"go.viff.dev/viff/internal/lp/static/rule"
+	"github.com/go-air/lp"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/pkglp"
+	"github.com/go-air/lp/static/rule"
 )
 
 // Fact is a declared fact.

@@ -13,7 +13,7 @@ import (
 	"golang.org/x/tools/go/ssa"
 	"golang.org/x/tools/go/ssa/ssautil"
 
-	"go.viff.dev/viff/internal/lp/static/pkglp"
+	"github.com/go-air/lp/static/pkglp"
 )
 
 // Program is a loaded program.

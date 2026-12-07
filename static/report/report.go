@@ -9,10 +9,10 @@ import (
 
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp/static/finding"
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/rule"
-	"go.viff.dev/viff/internal/lp/static/summary"
+	"github.com/go-air/lp/static/finding"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/rule"
+	"github.com/go-air/lp/static/summary"
 )
 
 // Write writes one entry for each step, then the changes under no step, the

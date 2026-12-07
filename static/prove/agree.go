@@ -7,8 +7,8 @@ import (
 	"math/rand"
 	"reflect"
 
-	"go.viff.dev/viff/internal/lp"
-	"go.viff.dev/viff/internal/lp/static/sym"
+	"github.com/go-air/lp"
+	"github.com/go-air/lp/static/sym"
 )
 
 // Agrees sets each step's circuit beside the step run in Go, on the state

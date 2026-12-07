@@ -13,9 +13,9 @@ import (
 	"github.com/go-air/gini/z"
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/sym"
-	"go.viff.dev/viff/internal/lp/static/sym/symtest"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/sym"
+	"github.com/go-air/lp/static/sym/symtest"
 )
 
 // The test of the evaluator is Go: a function is evaluated into a circuit,

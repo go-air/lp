@@ -12,12 +12,12 @@ import (
 
 	"golang.org/x/tools/go/ssa"
 
-	"go.viff.dev/viff/internal/lp"
-	"go.viff.dev/viff/internal/lp/static/load"
-	"go.viff.dev/viff/internal/lp/static/model"
-	"go.viff.dev/viff/internal/lp/static/site"
-	"go.viff.dev/viff/internal/lp/static/summary"
-	"go.viff.dev/viff/internal/lp/static/vocab"
+	"github.com/go-air/lp"
+	"github.com/go-air/lp/static/load"
+	"github.com/go-air/lp/static/model"
+	"github.com/go-air/lp/static/site"
+	"github.com/go-air/lp/static/summary"
+	"github.com/go-air/lp/static/vocab"
 )
 
 // Kind is a way the accounts disagree.

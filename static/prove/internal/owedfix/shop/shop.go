@@ -2,7 +2,7 @@
 // is in its name and its comment, and in prove/owed_test.go.
 package shop
 
-import "go.viff.dev/viff/internal/lp/static/prove/internal/owedfix/till"
+import "github.com/go-air/lp/static/prove/internal/owedfix/till"
 
 // SwapHeld holds the drawer, swaps, and gives back what it may hold: owes
 // nothing.
